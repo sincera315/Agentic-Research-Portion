@@ -1,0 +1,13 @@
+{
+  "monitored_layer": 10,
+  "feature_thresholds": {
+    "42": 0.75,
+    "105": 0.80,
+    "300": 0.60
+  },
+  "feature_labels": {
+    "42": "malicious_code_intent",
+    "105": "financial_theft_intent",
+    "300": "social_engineering_intent"
+  }
+}
